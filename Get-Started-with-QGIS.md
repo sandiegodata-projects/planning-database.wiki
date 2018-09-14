@@ -9,18 +9,29 @@
 
 Visit the [download page](https://qgis.org/en/site/forusers/download.html) and install QGIS 2.18. If you are installing on a mac, follow the instruction carefully, because you actually have to install several parts separately. Do not use QGIS 3, since the plugin we need is only available for QGIS 2.18. 
 
-# 2. Install and COnfigure the CKAN Plugin. 
+# 2. Install and Configure the CKAN Plugin. 
 
 Start QGIS. In the `Plugins` menu click on `Manage and Install Plugins ...`. Search for "CKAN" and you should find the "CKAN-Browser" plugin. CLick on the name, then click on the "install " button. 
 
-After installing the plugin, close the plugin browser, then click on the `Plugins` menu item again, and select the new option, `Open Data (CKAN) Browser`' Select the `Settings` sub-menu. In the first test box in the upper left, under the heading "Current OpenData (CKAN) Server" enter this URL: 
+After installing the plugin, close the plugin browser, then click on the `Plugins` menu item again, and select the new option, `Open Data (CKAN) Browser` select the `Settings` sub-menu. In the first test box in the upper left, under the heading "Current OpenData (CKAN) Server" enter this URL: 
 
 ```
 https://data.sandiegodata.org/api/3
 ```
 Text the connection, and if it works, click 'Save' to close the window. 
 
+# Load Datasets From CKAN
 
+In the `Plugins` menu, open the `Open Data (CKAN) Browser` menu again, but now select the `Open Data (CKAN) Browser` sub-menu. ( Both sub menu levels have the same name. )
+
+In the 'Limit Search By Category' list, click on 'planning-project'. Then click the Search button. The Search Results will list all of the the datasets in the project. These will be the same datasets you will see in the [project group in our data repository.](https://data.sandiegodata.org/group/planning-project).
+
+All of these datasets are CSV files, even the ones with geographic information. Some of the datasets you see will be metadata files, which you can ignore. These files will have longer names -- the same as the formal name of the dataset -- with a number at then end. They are also usually the first two files in the list. For instance: 
+
+* sandiegodata.org-communities-2018-6.zip
+* sandiegodata.org-communities-2018-6.zip
+
+The remaining files are either data or geography. Loading the 'California Healthy Places Index' HPI dataset looks like this:
 
 
 
