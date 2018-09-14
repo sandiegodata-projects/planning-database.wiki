@@ -55,6 +55,6 @@ After you've loaded the tracts and the HPI file, your main QGIS screen should ha
 
 ![](http://planning.sandiegodata.org/assets/loaded-tracts-hpi.png)
 
-In the next step we will join the two layers and create a thematic map. 
+In the next step we will join the two layers and [[create a thematic map]]. 
 
 
