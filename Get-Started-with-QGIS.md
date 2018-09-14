@@ -2,8 +2,6 @@
 1. [Install QGIS](https://qgis.org/en/site/forusers/download.html)
 2. In QGIS, install the CKAN Plugin. 
 3. Using the CKAN Plugin, load datasets for the Planning Project. 
-4. Join Data files to attribute files
-5. Create thematic maps. 
 
 # 1. Install QGIS
 
@@ -32,6 +30,10 @@ In the `Plugins` menu, open the `Open Data (CKAN) Browser` menu again, but now s
 
 ![](http://planning.sandiegodata.org/assets/ckan-browser.png)
 
+You can also get to the CKAN BRowser with the CKAN browser panel, which will have icons that look like this: 
+
+![](http://planning.sandiegodata.org/assets/ckan-browser-icon.png)
+
 In the 'Limit Search By Category' list, click on 'planning-project'. Then click the Search button. The Search Results will list all of the the datasets in the project. These will be the same datasets you will see in the [project group in our data repository.](https://data.sandiegodata.org/group/planning-project).
 
 All of these datasets are CSV files, even the ones with geographic information. Some of the datasets you see will be metadata files, which you can ignore. These files will have longer names -- the same as the formal name of the dataset -- with a number at then end. They are also usually the first two files in the list. For instance: 
@@ -46,5 +48,13 @@ The remaining files are either data or geography. Loading the 'California Health
 Click on the "Load Data" button to load the file. The HPI file is a datafile, not a geography file, so note that the "Point Coordinates" radio button is pre-selected, but there is no field names in "X Field" and "Y Field", because QGIS could not guess what those fields would be. ( It would have guessed "lat" and "lon" if they were columns in the dataset ). Tell QGIS that this is not a geographic file by clicking the "No Geometry" radio button, then click "OK". 
 
 ![](http://planning.sandiegodata.org/assets/load-hpi.png)
+
+Now go back to the Open Data browser window and load the "tracts" dataset from the "Community and City and Tract Boundaries in San Diego County". The "tracts" dataset does have geometry, so when you load it, the window to create the layer should have the "Well Known Text (WKT)" radio button selected. 
+
+After you've loaded the tracts and the HPI file, your main QGIS screen should have a map of San Diego and two layers in the left side layer browser, one for "hpi" and one for "tracts".
+
+![](http://planning.sandiegodata.org/assets/loaded-tracts-hpi.png)
+
+In the next step we will join the two layers and create a thematic map. 
 
 
