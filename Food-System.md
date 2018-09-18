@@ -4,3 +4,5 @@
 [Farm To School Census we did last year. ](https://data.sandiegodata.org/dataset/fns-usda-gov-f2s_census-2015-2)
 
 [USDA Food Access Atlas](https://www.ers.usda.gov/data-products/food-access-research-atlas/download-the-data.aspx#.U8knCrGHM1I)
+
+[San Diego Food System Indicators](http://asi.ucdavis.edu/programs/sarep/publications/food-and-society/sdcountyfoodshedassessment2010.pdf)
