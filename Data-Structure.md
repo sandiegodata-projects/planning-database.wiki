@@ -1,0 +1,15 @@
+Data Categories
+* civic
+* demographic
+* economy
+* education
+* employment
+* environment
+* geography
+* health
+* healthcare
+* housing
+* income
+* metadata
+* neighborhood
+* transportation
